@@ -1,6 +1,6 @@
 # x-cmd/draw System Architecture
 
-![x-cmd/draw demo - from prompt to interactive architecture](assets/x-cmd-draw-demo.gif)
+![x-cmd/draw demo - from prompt to interactive architecture](https://github.com/qiakai/x-cmd-draw-demo/raw/26088abe6316268585fabfa85231e21348d190d4/assets/x-cmd-draw-demo.gif)
 
 [Download HD 1080p MP4](assets/x-cmd-draw-demo-1080p.mp4) (36s, 1920x1080, 30fps)
 
